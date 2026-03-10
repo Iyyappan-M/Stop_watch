@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stopwatch | Precision & Style</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description"
+        content="A modern, high-precision stopwatch with lap timing features and a premium glassmorphism design.">
+</head>
+
+<body>
+    <div class="background-dots"></div>
+    <div id="particles-container" class="particles-container"></div>
+    <div class="container">
+        <div class="stopwatch-card">
+            <h1>STEL<span>LAR</span></h1>
+            <div class="display-container">
+                <div id="display" class="display">00 : 00 : 00 : 00</div>
+                <div class="display-glow"></div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">
+                    <span class="icon">▶</span> START
+                </button>
+                <button id="pauseBtn" class="btn btn-pause" disabled>
+                    <span class="icon">‖</span> PAUSE
+                </button>
+                <button id="lapBtn" class="btn btn-lap" disabled>
+                    <span class="icon">⚑</span> LAP
+                </button>
+                <button id="resetBtn" class="btn btn-reset">
+                    <span class="icon">↺</span> RESET
+                </button>
+            </div>
+
+            <div class="laps-container" id="lapsContainer">
+                <div class="laps-header">
+                    <span>Lap Number</span>
+                    <span>Lap Time</span>
+                    <span>Total Time</span>
+                </div>
+                <ul id="lapsList" class="laps-list">
+                    <!-- Laps will be added here -->
+                    <li class="empty-msg">No laps recorded yet.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
